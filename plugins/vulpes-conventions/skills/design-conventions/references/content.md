@@ -8,6 +8,11 @@
 3. Use the capitalization of the base design system or of the platform, or sentence case when neither gives one.
 4. When the product runs with more than one kind of input, write "select", not "click" or "tap".
 5. In each language, use one level of formality in the whole product, for example 해요체 in Korean.
+6. Use natural wording from everyday consumer services in the target language.\
+   Do not use stiff administrative terms or literal translations from another language.
+7. Read each composed message with real filled values, including plural forms and relative-time formatters.\
+   Verify that the full sentence sounds natural and has no repeated words.
+8. Break lines between words or phrases (for example `word-break: keep-all` in Korean), and avoid single-word orphan lines in headings and short copy.
 
 ## Labels and messages
 

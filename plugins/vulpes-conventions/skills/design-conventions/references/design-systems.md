@@ -40,8 +40,8 @@ The user MAY select a design system that is not in the table.
 ## Use
 
 1. Do not mix the components of two design systems in one app.
-2. Change the look for the brand only with the theming of the base design system.\
-   Do not change the anatomy or the behavior of its components.
+2. Change the look for the brand with the theming of the base design system.\
+   Do not change the anatomy or the behavior of standard system controls; build service-specific domain surfaces as custom components with the same tokens.
 3. Check the contrast of each changed color again ([`color.md`](color.md)).
 4. To change to a new major version, use its migration guide.
 

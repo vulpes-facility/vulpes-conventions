@@ -50,6 +50,7 @@ The project selects a base design system, for example Material 3, Fluent 2, or I
 | File | Rules for |
 | --- | --- |
 | `design-brief.md` | The decisions of each service, their defaults, the verification matrix, and the template of `docs/conventions/design.md` |
+| `art-direction.md` | Visual direction exploration, visual hierarchy, anti-slop restraint, and rendered visual review |
 | `principles.md` | Less, but better, usability heuristics for reviews, and principles for cases that rules do not cover |
 | `design-systems.md` | The selection and the use of a base design system, and custom design systems |
 | `tokens.md` | Token tiers, names, scales, themes, and the source of the tokens |

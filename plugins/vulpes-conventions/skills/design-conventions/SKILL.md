@@ -44,8 +44,8 @@ MUST, MUST NOT, SHOULD, SHOULD NOT, and MAY are BCP 14 keywords (RFC 2119, RFC 8
    When none does the work, add one to the design system, not to one screen only.
 2. Do not use raw values in screens and components.\
    Use a semantic or a component token for each color, size, space, radius, shadow, font, and duration ([`references/tokens.md`](references/tokens.md)).
-3. On each platform, use the controls and the patterns of the platform for navigation, back, system dialogs, menus, keyboard shortcuts, and gestures.\
-   Show the brand with tokens, icons, and images, not with changed controls.
+3. On each platform, use the controls and the patterns of the platform for navigation, back, system dialogs, menus, keyboard shortcuts, text input, and gestures.\
+   Show the brand with tokens, icons, images, and the main domain surface of the service, not with non-standard system controls.
 4. Meet WCAG 2.2 level AA on each platform, also in native apps ([`references/accessibility.md`](references/accessibility.md)).
 5. Design each state of each screen and each component: loading, empty, error, and the states in [`references/components.md`](references/components.md).\
    A design without these states is not complete.
@@ -59,7 +59,8 @@ MUST, MUST NOT, SHOULD, SHOULD NOT, and MAY are BCP 14 keywords (RFC 2119, RFC 8
 10. Give the same function the same pattern, position, name, and icon on each screen.
 11. When you write about a design, use the pattern names in [`references/glossary.md`](references/glossary.md).\
     When the user names a pattern with a different name, find it in that file, and use that pattern.
-12. Less, but better: do not add an element that helps no main task of the service.\
+12. Less, but better: remove elements and explanations that help no main task.\
+    Keep the visual anchor, hierarchy, and context that make each screen clear.\
     When the rules do not decide a case, use [`references/principles.md`](references/principles.md), and name the principle that you use.
 13. Do not use deceptive patterns.\
     Examples are hidden costs, paid extras or consent that are selected for the user, and a cancel flow harder than the sign-up.\
@@ -72,7 +73,7 @@ Read only the files that the task needs.
 
 | Task | Read first |
 | --- | --- |
-| Start the design of a service, or select a base design system | [`references/design-brief.md`](references/design-brief.md), [`references/design-systems.md`](references/design-systems.md) |
+| Start the design of a service, or select a base design system | [`references/design-brief.md`](references/design-brief.md), [`references/design-systems.md`](references/design-systems.md), [`references/art-direction.md`](references/art-direction.md) |
 | Set up a design system, add a token or a theme, or select colors or fonts | [`references/tokens.md`](references/tokens.md), [`references/color.md`](references/color.md), [`references/typography.md`](references/typography.md) |
 | Design a screen, a flow, a component, or a form | [`references/layout.md`](references/layout.md), [`references/components.md`](references/components.md), [`references/input.md`](references/input.md), [`references/content.md`](references/content.md) |
 | Design for a platform, or for more than one platform | [`references/platforms.md`](references/platforms.md) |
@@ -81,7 +82,7 @@ Read only the files that the task needs.
 | Write UI text, or add a language | [`references/content.md`](references/content.md) |
 | Name a pattern, or find the pattern that the user names | [`references/glossary.md`](references/glossary.md) |
 | Apply an accessibility standard that the user or the project names | [`references/accessibility.md`](references/accessibility.md) |
-| Review a design or a built UI | [`references/principles.md`](references/principles.md), [`references/design-brief.md`](references/design-brief.md) (verification matrix), [`references/accessibility.md`](references/accessibility.md) |
+| Review a design or a built UI | [`references/principles.md`](references/principles.md), [`references/art-direction.md`](references/art-direction.md), [`references/design-brief.md`](references/design-brief.md) (verification matrix), [`references/accessibility.md`](references/accessibility.md) |
 
 ## 4. Platforms
 

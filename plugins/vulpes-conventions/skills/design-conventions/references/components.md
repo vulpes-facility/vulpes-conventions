@@ -38,8 +38,9 @@ The states of a component are enabled, hover, focus, pressed, selected, disabled
 
 ## Forms
 
-1. Give each field a visible label.\
-   Do not use the placeholder as the label.
+1. Give each form field a visible label.\
+   Do not use the placeholder as the label.\
+   A standalone search field whose heading, search icon, and placeholder make its purpose clear MAY use an accessible label that is hidden on screen.
 2. Mark the required fields, or the optional fields when most fields are required.
 3. Validate a field when the user leaves it, or when the user submits the form.\
    Do not show an error while the user types in a field for the first time.
