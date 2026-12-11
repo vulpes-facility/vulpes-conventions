@@ -23,7 +23,9 @@ The answers go in `docs/conventions/design.md` of the project.
 | --- | --- | --- | --- |
 | The kind of service, its main users, and their main tasks | Ask | None | All files |
 | Target platforms | Ask | None | [`platforms.md`](platforms.md) |
+| Primary form factor and main window size | Ask | None | [`layout.md`](layout.md) |
 | Base design system and its version | Ask | A recommendation only | [`design-systems.md`](design-systems.md) |
+| Art direction: material, light, palette, and visual density | Ask | None | [`art-direction.md`](art-direction.md) |
 | Brand: colors, fonts, logo, and illustration style | Ask | The values of the base design system | [`tokens.md`](tokens.md), [`color.md`](color.md), [`typography.md`](typography.md), [`icons.md`](icons.md) |
 | Languages, and right-to-left scripts | Ask | The language of the user only | [`content.md`](content.md) |
 | Supported browsers | Default | The browsers that the project supports for its code | `SKILL.md`, section 2 |
@@ -47,7 +49,8 @@ The answers go in `docs/conventions/design.md` of the project.
    b. The largest window with a pointer and a keyboard.\
    c. Each target platform.\
    d. Each browser engine of the supported browsers, and the oldest supported version.\
-   e. Each language direction that the product supports.
+   e. Each language direction that the product supports.\
+   f. Visual craft at real size: alignment, spacing rhythm, clipping, overlap, line breaks, and balance ([`art-direction.md`](art-direction.md)).
 3. Before you report a design or a UI as complete, check it in each row of the matrix.\
    When you cannot check a row, tell the user which rows you did not check.
 
@@ -66,6 +69,7 @@ The answers go in `docs/conventions/design.md` of the project.
 ## Targets
 
 - Platforms:
+- Primary form factor:
 - Browsers:
 - Window sizes:
 - Input methods:
@@ -73,6 +77,7 @@ The answers go in `docs/conventions/design.md` of the project.
 ## Design system
 
 - Base design system and version:
+- Art direction:
 - Brand:
 - Density:
 - Motion:

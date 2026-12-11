@@ -14,7 +14,9 @@
    | Large | 1200 to 1599 | Sidebar | 1 or 2 |
    | Extra large | 1600 or more | Sidebar | 1 to 3 |
 
-3. Design the compact class first, then add the changes for each larger class.
+3. Start from the primary window size of the service.\
+   For example, start with compact for a phone app, or expanded and large for a desktop tool.\
+   Adapt each other window class to its space: do not stretch a phone layout, and do not shrink a desktop layout.
 4. Make a component adapt to the size of its container, so that it works in a sidebar and in the main area.
 5. Give a desktop window a minimum size, and make the layout work at each size up to full screen.\
    Keep the size and the position of the window, and use them again at the next start.
